@@ -12,8 +12,8 @@
 
 
 # Acuerdos adoptados para la próxima sesión
-  Usaremos GitKakren como forma de gestionar el repositorio.
-  Creamos las ramas de trabajo en el repositorio de Git para poder trabajar independientemente.
+  Usaremos GitKakren como forma de gestionar el repositorio.  
+  Creamos las ramas de trabajo en el repositorio de Git para poder trabajar independientemente.  
   Investigaremos sobre la tecnología SOLID para tener conocimientos necesarios para el desarrollo.
   
  
