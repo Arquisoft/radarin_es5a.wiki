@@ -6,7 +6,7 @@
 * Marcos Méndez García
 * Laura González González
 * Joaquín Hermida Giganto
-* Daniel pascual López 
+* Daniel Pascual López 
 * German Diaz González
 * Carla Santos Carrio
 
