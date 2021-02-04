@@ -7,7 +7,7 @@
 * Laura González González
 * Joaquín Hermida Giganto
 * Daniel Pascual López 
-* German Diaz González
+* German Díaz González
 * Carla Santos Carrio
 
 
