@@ -9,6 +9,8 @@
 * German Diaz González
 * Carla Santos Carrio
 
+Todos los participantes hemos acordado y descargado Node.js para trabajar con ello, además Node ya incluye npm, por tanto hemos probado a desplegar la aplicación de forma local.
+Tambíen hemos acordado utilizar una extensión del VisualCode llamada AsciiDoc para facilitarnos la realización de la documentación.
 
 Acuerdos adoptados para la próxima sesión
 
