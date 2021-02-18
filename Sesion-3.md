@@ -11,5 +11,6 @@
 
 ### Trabajo realizado para esta sesión:
 Germán: Bloque 2 de la documentación.
+Daniel: Bloque 4 de la documentación.
 
 ### Acuerdos adoptados para la próxima sesión
