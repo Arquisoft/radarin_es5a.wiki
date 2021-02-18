@@ -9,4 +9,7 @@
 * Daniel Pascual López
 * Germán Díaz González
 
+### Trabajo realizado para esta sesión:
+
+
 ### Acuerdos adoptados para la próxima sesión
