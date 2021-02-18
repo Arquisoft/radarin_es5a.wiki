@@ -10,6 +10,6 @@
 * Germán Díaz González
 
 ### Trabajo realizado para esta sesión:
-
+Germán: Bloque 2 de la documentación.
 
 ### Acuerdos adoptados para la próxima sesión
