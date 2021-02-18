@@ -4,7 +4,6 @@
 * Raúl Álvarez Álvarez
 * Marcos Méndez García
 * Laura González González
-* Joaquín Herminda Giganto
 * Daniel pascual López
 * German Diaz González
 * Carla Santos Carrio
