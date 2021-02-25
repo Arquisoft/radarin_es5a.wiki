@@ -6,7 +6,7 @@ Utilizaremos como editor de texto Visual Studio Code, SOLID para el manejo de da
 * Raúl Álvarez Álvarez
 * Marcos Méndez García
 * Laura González González
-* Joaquín Herminda Giganto
+* Joaquín Hermida Giganto
 * Daniel pascual López
 * German Diaz González
 * Carla Santos Carrio
