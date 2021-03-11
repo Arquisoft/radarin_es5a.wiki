@@ -12,4 +12,12 @@
 Probar el servicio web y partes de la aplicación móvil.
 
 ## Acuerdos adoptados para la próxima sesión:
-Cada uno se encargará de seguir implementando cada parte.
+Joaquín y Raúl se encargaran de la integración de BoostStrap y Express en la aplicación web 
+-Poner un mapa en la aplicación web.
+-Registrar las ubicaciones.
+Daniel y Marcos aplicación móvil.
+-Menu
+-Chat
+-Mapa con ubicaciones
+German y Laura pasar la información al mapa y aplicación desde los Pods
+
