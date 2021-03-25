@@ -8,6 +8,7 @@
 - Marcos Méndez García
 
 ## Trabajo realizado durante esta sesión:
+- 
 - Solucionar problemas react-native con Android.
 - Solucionar problemas con los test de la aplicación.
 
