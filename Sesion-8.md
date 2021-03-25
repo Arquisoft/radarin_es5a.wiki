@@ -18,10 +18,15 @@
 - Solucionar problemas react-native con Android.
 - Solucionar problemas con los test de la aplicación.
 
+## Trabajo realizado durante esta semana:
+- Germán está a medio camino en la integración de firebase con la aplicación web, ha creado una base de datos en firebase de la que se servirán la app web y la app móvil.
+- Daniel está a medio camino con la integración de los Pods a la app móvil, ha integrado React-Native en la app móvil.
+- Marcos está a medio camino con el desarrollo del chat de la app móvil.
+
 ## Acuerdos adoptados para la próxima sesión:
-- Joaquín seguirá trabajando con el front-end.
-- Raúl actualizará la documentación.
-- Germán seguirá trabajando en la inclusión de firebase en la app.
-- Laura seguirá trabajando en los amigos de Solid.
+- Joaquín se encargará de integrar el front-end a la nueva app react.
+- Raul se encargará de documentar todos los cambios de la app.
+- Germán seguirá trabajando en la inclusión de firebase en la app y de leer y escribir datos desde la aplicación.
+- Laura se encargará de añadir a la app una forma de añadir y obtener amigos desde Solid. 
 - Daniel integración de la app Android con los Pods de Solid.
 - Marcos desarrollo chat app android.
