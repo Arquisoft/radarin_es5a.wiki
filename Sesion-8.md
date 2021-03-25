@@ -19,9 +19,9 @@
 - Solucionar problemas con los test de la aplicación.
 
 ## Acuerdos adoptados para la próxima sesión:
-- Joaquín
-- Raúl
-- Germán
-- Laura
-- Daniel
-- Marcos
+- Joaquín seguirá trabajando con el front-end.
+- Raúl actualizará la documentación.
+- Germán seguirá trabajando en la inclusión de firebase en la app.
+- Laura seguirá trabajando en los amigos de Solid.
+- Daniel integración de la app Android con los Pods de Solid.
+- Marcos desarrollo chat app android.
