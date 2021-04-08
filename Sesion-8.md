@@ -25,7 +25,7 @@
 
 ## Acuerdos adoptados para la próxima sesión:
 - Joaquín se encargará de integrar el front-end a la nueva app react.
-- Raul se encargará de documentar todos los cambios de la app.
+- Raul se encargará de documentar todos los cambios de la app y de la integración contínua.
 - Germán seguirá trabajando en la inclusión de firebase en la app y de leer y escribir datos desde la aplicación.
 - Laura se encargará de añadir a la app una forma de añadir y obtener amigos desde Solid. 
 - Daniel integración de la app Android con los Pods de Solid.
