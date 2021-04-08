@@ -16,7 +16,7 @@
 ## Acuerdos adoptados para la próxima sesión:
 - Joaquín se encargará de ayudar con la lectura de ubicaciones de Firebase.
 - Raul se encargará de documentar todos los cambios de la app y de la integración continua.
-- Germán seguirá trabajando en la inclusión de firebase en la app y de leer y escribir datos desde la aplicación.
+- Germán una vez conectado Firebase, se encargará de leer ubicaciones desde la aplicación web.
 - Laura se encargará de añadir a la app una forma de añadir y obtener amigos desde Solid. 
-- Daniel integración de la app Android con los Pods de Solid.
-- Marcos desarrollo chat app android.
+- Daniel terminar la comunicación de los Pods con la App movil.
+- Marcos finalizar el chat en la app android.
