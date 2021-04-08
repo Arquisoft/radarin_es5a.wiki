@@ -1,11 +1,11 @@
-# 25/03/2021
+# 08/04/2021
 
 ## Lista de Participantes:
 - Laura González González
 - Joaquín Hermida Giganto
 - Daniel Pascual López
 - Germán Díaz González
-- Raul 
+- Raúl Álvarez Álvarez
 
 ## Trabajo realizado durante esta semana:
 - Germán ha conseguido conectar la restApi con Firebase, ahora tenemos nombres y ubicaciones en Firebase.
