@@ -12,6 +12,7 @@
 - Daniel llegó a un punto muerto con React-Native, por problemas de compatibilidad de librerias, tomó la decisión de hacer la conexión con Solid con Java puro y la restApi.
 - Marcos investigación sobre app movil y los pods, y desarrollo del chat de la app movil.
 - Joaquín mejoró la interfaz de usuario actualizando el mapa.
+- Laura hizo parte de la funcionalidad de los amigos.
 
 ## Acuerdos adoptados para la próxima sesión:
 - Joaquín se encargará de ayudar con la lectura de ubicaciones de Firebase.
