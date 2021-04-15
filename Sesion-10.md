@@ -14,6 +14,7 @@ Trabajo asignado para la siguiente semana:
 ## German
 - Integración continua (Esperando ayuda desde foros)
 - Investigar nuevos test cucumber.
+- Modificar la base de datos para que siga los estándares de guardado.
 ## Marcos
 - Acabar el chat 
 - Arreglar el mapa
