@@ -17,6 +17,7 @@ Trabajo asignado para la siguiente semana:
 - Actualizar documentación.
 ## Marcos
 - Actualizar documentación.
+- Acabar de integrar los mensajes de chat y arreglar los errores de dependencias de los permisos en el Android Manifest.
 ## Daniel
 - Hacer todos los últimos métodos restantes en la restApi.
 - Continuar con el login de los pods en la RestApi.
