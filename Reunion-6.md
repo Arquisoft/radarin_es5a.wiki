@@ -1,0 +1,1 @@
+Nos reunimos el día 30_04_2021 a las 20:00, German Diaz y Daniel Pascual para acabar de implementar la funcionalidad del mapa y restApi.
