@@ -1,0 +1,1 @@
+Nos reunimos el día 1/05/2021 a las 10:15 Germán y Daniél para acabar la funcionalidad principal de la app, enviar la ubicacion del usuario a Firebase, recoger todas las ubicaciones y pintarlas en tiempo real en el mapa. También se intentó probar el despliegue de docker en local y varios puntos más.
