@@ -1,0 +1,1 @@
+Nos reunimos German, Daniel y Marcos a las 6 del 05/05/21 para hacer el PowerPoint de la presentación y organizarla.
