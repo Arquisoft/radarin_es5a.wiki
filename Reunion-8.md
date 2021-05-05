@@ -1,0 +1,1 @@
+Nos reunimos German y Daniel a las 10 del  05/05/21 para intentar desplegar la aplicación. Sin conseguirlo
